@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Start style css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Start bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body style="background-color: #f1f4ff ;">
+
+<!-- Start header home  -->
+<header class="d-flex justify-content-center align-items-center mt-5">
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="Img/56f58c5bbae6320e1aa5d36445fd722b.jpg" class="w-75 rounded">
+        </div>
+
+    <div class="col-md-6">
+        <h1>Create Account</h1>
+        <h5 class="text-muted">Go ahead and sign up , let everyone<Br>Know how awesome you are!</h5>
+        <h4 id="result" class="result"></h4>
+
+        <form action="created.html" method="post" onsubmit=" return validate()">
+
+            <input type="text" placeholder="Username"
+            class="form-control p-4 mt-3" id="user" name="user">
+
+            <input type="text" placeholder="Email" 
+            class="form-control p-4 mt-3" id="email" name="email">
+
+            <input type="password" placeholder="Password" 
+            class="form-control p-4 mt-3" id="pass" name="pass">
+
+            <input type="password" placeholder="Confirm Password" 
+            class="form-control p-4 mt-3" id="confirm" name="confirm">
+
+            <input type="submit" value="Creat new Account"
+            class="btn btn-primary btn-block mt-4">
+        </form>
+        </div>
+    </div>
+</div>
+</header>
+<!-- End header home -->
+<!-- Start jquery js -->
+<script src="js/jquery.slim.min.js"></script>
+<!-- Start popper js -->
+<script src="js/popper.min.js"></script>
+<!-- Start bootstrap js -->
+<script src="js/bootstrap.min.js"></script>
+<!-- Start main js -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
